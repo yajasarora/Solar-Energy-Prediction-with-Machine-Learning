@@ -58,6 +58,9 @@ XGBoost regressor (`learning_rate=0.1`, `max_depth=8`), evaluated on a 30% hold-
 
 The split is random, so readings taken minutes apart can fall in both train and test. Treat the score as interpolation accuracy, not forecasting accuracy.
 
+### Feature correlation
+![Correlation heatmap](images/correlation_heatmap.png)
+
 ## 🤝 Contributions
 
 Contributions to this project are welcome! If you have ideas for improving the prediction accuracy or adding new features, feel free to fork the repository and submit a pull request.
